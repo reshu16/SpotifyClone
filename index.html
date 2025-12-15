@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="logo.png" alt="Spotify">Spotify</li>
+            <li>
+                Home 
+            </li>
+            <li>
+                about
+            </li>
+        </ul>
+    </nav>
+    <div class="container">
+       
+    <div class="songlist"> <h1>Best of PlayList- Just Enjoy!!</h1>
+        <div class="songItemContainer">
+            <div class="songItem">
+        
+                <img src="iktara.jpeg" alt="1" >
+                <span class="songName"> Iktara</span>
+                <span class="songplaylist"><span class="timestamp">04:13 <i id="0" class=" songItemPlay fa-solid  fa-circle-play"></i></span> </span>
+            </div>
+             
+              <div class="songItem">
+                <img src="beetein.jpg" alt="1" style="width: 70px; height: 40px; border-radius: 20px; margin: 20px 10px;" >
+                <span class="songName"> Beetein Lamahein</span>
+                <span class="songplaylist"><span class="timestamp">04:13 <i id="1" class=" songItemPlay fa-solid fa-circle-play"></i></span> </span>
+            </div>
+              <div class="songItem">
+                <img src="deva.jpg" alt="1" style="width: 70px; height:40px" >
+                <span class="songName"> deva deva</span>
+                <span class="songplaylist"><span class="timestamp">04:13 <i id="2" class="songItemPlay fa-solid fa-circle-play"></i></span> </span>
+            </div>
+              <div class="songItem">
+                <img src="galiyan.jpg" alt="1" style="width: 70px; height: 40px;" >
+                <span class="songName"> Galliyan</span>
+                <span class="songplaylist"><span class="timestamp">04:13 <i id="3" class="songItemPlay fa-solid fa-circle-play"></i></span> </span>
+            </div>
+              <div class="songItem">
+                <img src="yado.jpg" alt="1" style="width: 70px; height: 40px;" >
+                <span class="songName"> yaadon ke jharakhon se</span>
+                <span class="songplaylist"><span class="timestamp">04:13 <i id="4" class="songItemPlay fa-solid  fa-circle-play"></i></span> </span>
+            </div>
+              <div class="songItem">
+                <img src="tera.jpg" alt="1" style="width: 70px; height: 40px;" >
+                <span class="songName"> Tera Yaar Hoon Main</span>
+                <span class="songplaylist"><span class="timestamp">04:13 <i id="5" class="songItemPlay fa-solid fa-circle-play"></i></span> </span>
+            </div>
+        </div>
+    </div>
+    <div class="songbanner"></div>
+</div>
+<div class="bottom">
+    <input type="range" name="range" id="myProgressBar" min="0" value="0" max="100">
+    <div class="icons">
+        <!-- fontawseome icons -->
+         <i class="fa-solid fa-backward-step" id="previous"></i>
+         <i class="fa-solid fa-circle-play" id="masterPlay"></i>
+         <i class="fa-solid fa-forward-step" id="next"></i>
+         
+    </div>
+    <div class="songInfo">
+        <img src="fp.gif" alt="" id="gif">
+        <span id="masterSongName"></span>
+    </div>
+</div> 
+
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/14a547b381.js" crossorigin="anonymous"></script>
+</body>
+</html>
